@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     question: 'Do I need to book for breakfast or brunch at Bondi Beach?',
-    answer: 'Walk-ins are always welcome, but weekends between 9 AM and midday are our busiest hours — booking online via Quandoo guarantees your table with a view.',
+    answer: 'Walk-ins are always welcome, but weekends between 9 AM and midday are our busiest hours — booking online guarantees your table with a view.',
   },
   {
     question: 'What are the most popular dishes at Aaron’s Koshe?',

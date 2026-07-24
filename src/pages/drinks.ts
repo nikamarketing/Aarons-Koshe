@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     question: 'Do you take evening reservations at Bondi Beach?',
-    answer: 'We take table reservations online via Quandoo and by phone, and walk-ins are always welcome. Find us at 94 Campbell Parade — open until 11 PM daily.',
+    answer: 'We take table reservations online and by phone, and walk-ins are always welcome. Find us at 94 Campbell Parade — open until 11 PM daily.',
   },
 ];
 

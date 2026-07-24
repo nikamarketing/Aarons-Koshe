@@ -227,7 +227,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <section class="cta-banner" aria-label="Reserve a Table">
         <div class="container animate-fade-up" style="text-align:center;">
           <h2>Reserve Your Table at Aaron's Koshe</h2>
-          <p>Join us for breakfast by the beach or desserts at golden hour, overlooking beautiful Bondi. Book online in seconds via Quandoo.</p>
+          <p>Join us for breakfast by the beach or desserts at golden hour, overlooking beautiful Bondi. Book a table online in seconds.</p>
           <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.5rem;">
             <span style="display:inline-flex;align-items:center;gap:0.375rem;background:rgba(255,255,255,0.15);padding:0.4rem 1rem;border-radius:2rem;font-size:0.875rem;font-weight:600;">
               ${ICONS.clock} Open Daily: 5 AM – 11 PM

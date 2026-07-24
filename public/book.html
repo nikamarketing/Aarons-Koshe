@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Table — Aaron's Koshe</title>
+<meta name="description" content="Reserve your table at Aaron's Koshe, cafe and restaurant on Bondi Beach.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#15588C">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:'Lato',system-ui,sans-serif;background:#F0F5F9;color:#1A1A1A;
+    min-height:100vh;display:flex;flex-direction:column}
+  .bookbar{background:#15588C;color:#fff;padding:.9rem 1.2rem;display:flex;align-items:center;
+    justify-content:space-between;gap:1rem}
+  .bookbar .name{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:1.3rem}
+  .bookbar a{color:#fff;text-decoration:none;font-size:.9rem;font-weight:700;opacity:.92}
+  .bookbar a:hover{opacity:1;text-decoration:underline}
+  .bookwrap{flex:1;display:flex;align-items:flex-start;justify-content:center;padding:2rem 1rem 3rem}
+  .bookcol{width:100%;max-width:460px}
+  /* when shown inside the contact-page iframe, drop the page chrome */
+  .embed .bookbar,.embed .bb-title,.embed .bb-sub{display:none}
+  .embed body{background:transparent}
+  .embed .bookwrap{padding:.4rem}
+  .embed .bb-form{box-shadow:none;border:0;padding:.4rem 0}
+</style>
+<script>if(window.top!==window.self){document.documentElement.className='embed';}</script>
+</head>
+<body>
+  <div class="bookbar">
+    <span class="name">Aaron's Koshe</span>
+    <a href="/">&larr; Back to site</a>
+  </div>
+  <div class="bookwrap">
+    <div class="bookcol">
+      <div class="bb-reserve" data-venue="aarons"
+           data-endpoint="https://jrqzrtrqufgronofkwgb.supabase.co/rest/v1/reservations"
+           data-key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpycXpydHJxdWZncm9ub2Zrd2diIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ5MDg5NzcsImV4cCI6MjEwMDQ4NDk3N30.BiAk6bbFi8QAd8ZGhlKbU4FO1QNR-sthwoXZEOOH0cw"
+           style="--bb-primary:#15588C;--bb-primary-dark:#0E3E63;--bb-accent:#3FA9D0;
+                  --bb-cream:#ffffff;--bb-ink:#1A1A1A;--bb-muted:#5f6b74;--bb-field:#ffffff;
+                  --bb-font-head:'Playfair Display',Georgia,serif;--bb-font-body:'Lato',system-ui,sans-serif;">
+        <form class="bb-form" novalidate>
+          <h3 class="bb-title">Book a table</h3>
+          <p class="bb-sub">We will confirm your booking by phone or text.</p>
+
+          <label class="bb-field"><span>Full name</span>
+            <input name="guest_name" type="text" autocomplete="name" required></label>
+          <label class="bb-field"><span>Phone</span>
+            <input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="bb-field"><span>Email (optional)</span>
+            <input name="email" type="email" autocomplete="email"></label>
+
+          <div class="bb-row">
+            <label class="bb-field"><span>Date</span><input name="res_date" type="date" required></label>
+            <label class="bb-field"><span>Time</span><input name="res_time" type="time" required></label>
+            <label class="bb-field"><span>Guests</span><input name="party_size" type="number" min="1" max="50" value="2" required></label>
+          </div>
+          <label class="bb-field"><span>Special requests (optional)</span>
+            <textarea name="notes" rows="2"></textarea></label>
+
+          <input name="company" tabindex="-1" autocomplete="off" aria-hidden="true"
+                 style="position:absolute;left:-9999px">
+          <button type="submit" class="bb-btn">Request booking</button>
+          <p class="bb-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+<style>
+  .bb-reserve *{box-sizing:border-box}
+  .bb-form{max-width:460px;display:flex;flex-direction:column;gap:.55rem;
+    background:var(--bb-cream);color:var(--bb-ink);padding:1.6rem;border-radius:16px;
+    border:1px solid rgba(0,0,0,.06);box-shadow:0 10px 30px rgba(0,0,0,.10);
+    font-family:var(--bb-font-body)}
+  .bb-title{font-family:var(--bb-font-head);color:var(--bb-primary);font-size:1.7rem;
+    font-weight:700;margin:0}
+  .bb-sub{color:var(--bb-muted);font-size:.9rem;margin:0 0 .5rem}
+  .bb-field{display:flex;flex-direction:column;gap:.25rem;font-size:.76rem;font-weight:700;
+    letter-spacing:.02em;color:var(--bb-ink)}
+  .bb-field span{text-transform:uppercase;font-size:.68rem;color:var(--bb-muted);letter-spacing:.06em}
+  .bb-field input,.bb-field textarea{font-family:var(--bb-font-body);font-weight:400;
+    padding:.62rem .7rem;border:1px solid #cdd8e0;border-radius:9px;font-size:1rem;
+    background:var(--bb-field);color:var(--bb-ink)}
+  .bb-field input:focus,.bb-field textarea:focus{outline:none;border-color:var(--bb-primary);
+    box-shadow:0 0 0 3px rgba(21,88,140,.18)}
+  .bb-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .bb-btn{margin-top:.5rem;padding:.85rem;border:0;border-radius:11px;cursor:pointer;
+    font-family:var(--bb-font-body);font-size:1rem;font-weight:700;letter-spacing:.02em;
+    background:var(--bb-primary);color:#fff;transition:background .15s}
+  .bb-btn:hover{background:var(--bb-primary-dark)}
+  .bb-btn:disabled{opacity:.6;cursor:default}
+  .bb-msg{margin:.3rem 0 0;font-size:.9rem;min-height:1.2em}
+  .bb-msg.ok{color:#127a2e;font-weight:600}
+  .bb-msg.err{color:#b3261e;font-weight:600}
+</style>
+
+<script>
+  (function () {
+    document.querySelectorAll(".bb-reserve").forEach(function (root) {
+      var form = root.querySelector("form"), msg = root.querySelector(".bb-msg"),
+          btn = root.querySelector(".bb-btn"),
+          endpoint = root.dataset.endpoint, key = root.dataset.key;
+      function ok(){ form.reset(); msg.className = "bb-msg ok";
+        msg.textContent = "Thanks! Your request is in. We will confirm shortly."; }
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        msg.className = "bb-msg"; msg.textContent = "";
+        var f = new FormData(form);
+        if (f.get("company")) { ok(); return; }   // honeypot
+        var payload = {
+          venue: root.dataset.venue,
+          guest_name: (f.get("guest_name") || "").trim(),
+          phone: (f.get("phone") || "").trim(),
+          email: (f.get("email") || "").trim() || null,
+          party_size: parseInt(f.get("party_size") || "2", 10) || 2,
+          res_date: f.get("res_date"),
+          res_time: f.get("res_time"),
+          notes: (f.get("notes") || "").trim() || null
+        };
+        btn.disabled = true; btn.textContent = "Sending...";
+        fetch(endpoint, {
+          method: "POST",
+          headers: {
+            "apikey": key, "Authorization": "Bearer " + key,
+            "content-type": "application/json", "Prefer": "return=minimal"
+          },
+          body: JSON.stringify(payload)
+        })
+          .then(function (r) { if (r.ok) { ok(); } else { throw new Error(); } })
+          .catch(function () {
+            msg.className = "bb-msg err";
+            msg.textContent = "Please check your details and try again, or call us.";
+          })
+          .finally(function () { btn.disabled = false; btn.textContent = "Request booking"; });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

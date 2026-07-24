@@ -98,9 +98,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 <iframe
                   src="${config.reservationUrl}"
                   width="100%"
-                  height="480"
+                  height="640"
                   style="border: none; display: block;"
-                  title="Reserve a table at Aaron's Koshe via Quandoo"
+                  title="Book a table at Aaron's Koshe"
                   loading="lazy">
                 </iframe>
               </div>
