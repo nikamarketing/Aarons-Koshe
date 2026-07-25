@@ -14,6 +14,7 @@ export default defineConfig({
         gallery: resolve(__dirname, 'gallery.html'),
         contact: resolve(__dirname, 'contact.html'),
         blog: resolve(__dirname, 'blog.html'),
+        'bondi-evening-drinks-wine-cocktails': resolve(__dirname, 'bondi-evening-drinks-wine-cocktails.html'),
         'specialty-coffee-guide': resolve(__dirname, 'specialty-coffee-guide.html'),
         'bondi-breakfast-guide': resolve(__dirname, 'bondi-breakfast-guide.html'),
         'cafe-culture-bondi-beach': resolve(__dirname, 'cafe-culture-bondi-beach.html'),

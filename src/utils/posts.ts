@@ -21,6 +21,43 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'bondi-evening-drinks-wine-cocktails',
+    title: 'Sunset Drinks in Bondi: Wine, Cocktails and Aperitivo at Aaron’s Koshe',
+    metaTitle: 'Evening Drinks in Bondi | Aaron’s Koshe Bondi Blog',
+    description:
+      'Where to drink in Bondi Beach after the sun goes down. A local’s guide to evening wine, cocktails and aperitivo hour at Aaron’s Koshe on Campbell Parade, open until 11 PM.',
+    datePublished: '2026-07-26',
+    readTime: '5 min read',
+    category: 'Drinks',
+    image: 'https://images.unsplash.com/photo-1597241693839-07d7fb803af1?w=1200&q=80',
+    imageAlt: 'A cocktail being served across a warmly lit evening bar',
+    keywords: ['evening drinks Bondi', 'cocktails Bondi Beach', 'wine bar Bondi', 'aperitivo Sydney', 'where to drink Bondi'],
+    contentHtml: `
+      <p>Everyone knows Bondi in the morning: the swim, the sand, the flat white. Fewer people know what the beach does once the light turns gold. The truth is that Bondi at dusk is at its best, the crowds thin, the air softens, and the strip settles into something slower. It is the perfect hour for a drink, and at <a href="/drinks">Aaron’s Koshe</a> we stay open until 11 PM to catch every minute of it.</p>
+
+      <h2>The golden hour belongs to the beach</h2>
+      <p>There is a stretch of about an hour after the sun drops behind the buildings when Campbell Parade glows. The day-trippers have gone home, the pavement tables open up, and the whole beachfront exhales. This is aperitivo hour, that Mediterranean idea of a light drink and something small to eat before dinner, and Bondi was practically built for it. Grab an outside table, order a spritz, and watch the promenade go by.</p>
+
+      <h2>What to drink as the sun goes down</h2>
+      <p>Evening drinking is not about complication, it is about matching the mood. A few things we reach for once the light shifts:</p>
+      <ul>
+        <li><strong>A crisp white or ros&eacute;.</strong> Nothing beats a cold glass of something dry and mineral with the sea air still on your skin.</li>
+        <li><strong>The classic spritz.</strong> Bitter, bubbly and low in alcohol, it is the definitive golden-hour drink for a reason.</li>
+        <li><strong>A proper cocktail.</strong> When the occasion calls for it, a well-made negroni or margarita turns a drink into an evening.</li>
+        <li><strong>Something zero-proof.</strong> The best bars now take alcohol-free drinks seriously, so the driver and the sober-curious never get stuck with a soft drink.</li>
+      </ul>
+
+      <h2>Always order a little food</h2>
+      <p>The golden rule of aperitivo is that you never drink on an empty stomach. A few small plates to share, something salty, something to pick at, keeps the evening relaxed and stretches it out. Have a look at the <a href="/menu">full menu</a> and build a grazing table rather than committing to a big sit-down meal. Drinks and small plates, elbows on the table, no rush. That is the format.</p>
+
+      <h2>Why evenings in Bondi beat the crowds</h2>
+      <p>The middle of the day at the beach is glorious and chaotic in equal measure. Evenings are the local’s secret: easier to get a table, cooler in summer, and far more atmospheric. You get the same view with a fraction of the queue. If you have only ever seen Bondi at brunch, an evening here is a different place entirely, and a quieter, better one.</p>
+
+      <h2>Come for sunset, stay for the evening</h2>
+      <p>We are at 94 Campbell Parade, open every day from 5 AM right through to 11 PM, so you can start with a sunrise coffee and end with a nightcap in the same spot. Wander in after your beach walk, take an outside table, and let the evening do the rest. Browse our <a href="/drinks">drinks list</a> or just <a href="/contact">drop by</a> and see what the bar is pouring tonight.</p>
+    `,
+  },
+  {
     slug: 'specialty-coffee-guide',
     title: 'What Makes Specialty Coffee Special — and How We Brew It in Bondi',
     metaTitle: 'Specialty Coffee Guide | Aaron’s Koshe Bondi Blog',
