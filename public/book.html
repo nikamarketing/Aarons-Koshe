@@ -113,7 +113,6 @@
         e.preventDefault();
         msg.className = "bb-msg"; msg.textContent = "";
         var f = new FormData(form);
-        if (f.get("company")) { ok(); return; }   // honeypot
         var payload = {
           venue: root.dataset.venue,
           guest_name: (f.get("guest_name") || "").trim(),
