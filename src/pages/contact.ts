@@ -127,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
       '@context': 'https://schema.org',
       '@type': 'ContactPage',
       name: `Contact ${config.brand.name}`,
-      url: `${config.seo.siteUrl}/contact.html`,
+      url: `${config.seo.siteUrl}/contact`,
     })}</script>
     <script type="application/ld+json">${generateBreadcrumbSchema([
       { name: 'Home', url: '/' },

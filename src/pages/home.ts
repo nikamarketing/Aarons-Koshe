@@ -1,7 +1,7 @@
 import { SITE_CONFIG } from '../utils/config';
 import { renderHeader, initHeader } from '../components/header';
 import { renderFooter } from '../components/footer';
-import { generateRestaurantSchema, generateOrganizationSchema, generateWebSiteSchema, generateReviewSchema } from '../components/schema';
+import { generateRestaurantSchema, generateOrganizationSchema, generateWebSiteSchema } from '../components/schema';
 import { generateBreadcrumbSchema } from '../utils/seo';
 import { initTracking } from '../components/tracking';
 import { initAnimations, initDragScroll } from '../utils/animations';
@@ -372,7 +372,6 @@ document.addEventListener('DOMContentLoaded', () => {
     <script type="application/ld+json">${generateRestaurantSchema()}</script>
     <script type="application/ld+json">${generateOrganizationSchema()}</script>
     <script type="application/ld+json">${generateWebSiteSchema()}</script>
-    ${generateReviewSchema()}
     <script type="application/ld+json">${generateBreadcrumbSchema([
       { name: 'Home', url: '/' },
     ])}</script>

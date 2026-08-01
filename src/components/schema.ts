@@ -16,8 +16,8 @@ function locationSchema(): object {
     priceRange: config.brand.priceRange,
     servesCuisine: config.brand.cuisine,
     acceptsReservations: 'True',
-    menu: `${config.seo.siteUrl}/menu.html`,
-    hasMenu: `${config.seo.siteUrl}/menu.html`,
+    menu: `${config.seo.siteUrl}/menu`,
+    hasMenu: `${config.seo.siteUrl}/menu`,
     address: {
       '@type': 'PostalAddress',
       streetAddress: loc.address.street,
@@ -39,13 +39,10 @@ function locationSchema(): object {
         closes: '23:00',
       },
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: loc.googleRating,
-      bestRating: 5,
-      worstRating: 1,
-      reviewCount: loc.googleReviewCount,
-    },
+    // No aggregateRating here on purpose. Google does not allow self-serving review
+    // markup for a LocalBusiness: a rating the business publishes about itself is
+    // ineligible for rich results and risks a structured-data manual action. The
+    // Google rating is still shown as visible page copy, it is just not marked up.
     sameAs: [
       config.social.facebook,
       config.social.instagram,
@@ -114,7 +111,7 @@ export function generateMenuSchema(): string {
     '@context': 'https://schema.org',
     '@type': 'Menu',
     name: `${config.brand.name} Menu`,
-    url: `${config.seo.siteUrl}/menu.html`,
+    url: `${config.seo.siteUrl}/menu`,
     inLanguage: 'en',
     hasMenuSection: menuSections,
   };
@@ -158,54 +155,19 @@ export function generateWebSiteSchema(): string {
   return JSON.stringify(schema);
 }
 
-export function generateReviewSchema(): string {
-  const reviews = [
-    {
-      body: "Best flat white in Sydney, hands down. The beans are incredible and the view of Bondi with your morning coffee is unbeatable.",
-      source: "Google Review",
-      rating: 5,
-    },
-    {
-      body: "The Big Bondi Breakfast after a morning swim is a ritual now. Generous, fresh and the staff remember your order. Highly recommended!",
-      source: "TripAdvisor Review",
-      rating: 5,
-    },
-    {
-      body: "Came for brunch, stayed for iced lattes at sunset. Beautiful room, warm service and everything we ate was spot on.",
-      source: "Google Review",
-      rating: 5,
-    },
-  ];
-
-  return reviews.map(r => {
-    const schema = {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      reviewBody: r.body,
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: r.rating,
-        bestRating: 5,
-      },
-      author: {
-        '@type': 'Person',
-        name: r.source,
-      },
-      itemReviewed: {
-        '@type': 'Restaurant',
-        name: config.brand.fullName,
-      },
-    };
-    return `<script type="application/ld+json">${JSON.stringify(schema)}</script>`;
-  }).join('\n');
-}
+// generateReviewSchema() was removed on 2026-08-01. It emitted three hardcoded
+// Review nodes whose author was a Person named "Google Review" / "TripAdvisor
+// Review". Those are sources, not people, and self-authored reviews about your
+// own business are disallowed by Google's review-snippet policy. If real reviews
+// are wanted as rich results, pull them from a third-party review platform that
+// publishes its own markup instead of minting Review nodes here.
 
 export function generateImageGallerySchema(): string {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'ImageGallery',
     name: `${config.brand.name} Photo Gallery`,
-    url: `${config.seo.siteUrl}/gallery.html`,
+    url: `${config.seo.siteUrl}/gallery`,
     description: `Photos of our specialty coffee, all-day breakfast, brunch plates, pastries, desserts and beachside cafe at ${config.brand.name} in Bondi Beach, Sydney.`,
     about: {
       '@type': 'Restaurant',

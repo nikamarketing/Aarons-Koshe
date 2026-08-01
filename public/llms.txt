@@ -17,15 +17,15 @@ Key facts:
 ## Pages
 
 - [Home](https://aaronskoshe.com.au/): Overview of the cafe, signature dishes and reservations
-- [Full Menu](https://aaronskoshe.com.au/menu.html): Complete menu with prices — coffee, breakfast, brunch, smoothies, pastries, cocktails
-- [Specialty Coffee](https://aaronskoshe.com.au/coffee.html): Coffee menu, brewing method and FAQs
-- [Breakfast & Brunch](https://aaronskoshe.com.au/breakfast.html): All-day breakfast and brunch menus with FAQs
-- [Drinks & Cocktails](https://aaronskoshe.com.au/drinks.html): Smoothies, juices, cocktails and bar FAQs
-- [About](https://aaronskoshe.com.au/about.html): The story and philosophy of Aaron's Koshe
-- [Blog](https://aaronskoshe.com.au/blog.html): Guides to specialty coffee, breakfast and cafe culture in Bondi
-- [Contact & Reservations](https://aaronskoshe.com.au/contact.html): Booking, opening hours, map and contact details
+- [Full Menu](https://aaronskoshe.com.au/menu): Complete menu with prices — coffee, breakfast, brunch, smoothies, pastries, cocktails
+- [Specialty Coffee](https://aaronskoshe.com.au/coffee): Coffee menu, brewing method and FAQs
+- [Breakfast & Brunch](https://aaronskoshe.com.au/breakfast): All-day breakfast and brunch menus with FAQs
+- [Drinks & Cocktails](https://aaronskoshe.com.au/drinks): Smoothies, juices, cocktails and bar FAQs
+- [About](https://aaronskoshe.com.au/about): The story and philosophy of Aaron's Koshe
+- [Blog](https://aaronskoshe.com.au/blog): Guides to specialty coffee, breakfast and cafe culture in Bondi
+- [Contact & Reservations](https://aaronskoshe.com.au/contact): Booking, opening hours, map and contact details
 
 ## Optional
 
-- [Gallery](https://aaronskoshe.com.au/gallery.html): Photos of dishes, drinks and the cafe
+- [Gallery](https://aaronskoshe.com.au/gallery): Photos of dishes, drinks and the cafe
 - [Sitemap](https://aaronskoshe.com.au/sitemap.xml): XML sitemap of all pages

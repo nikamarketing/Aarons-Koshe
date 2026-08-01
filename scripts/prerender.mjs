@@ -29,10 +29,27 @@ const PAGES = [
   { html: 'gallery.html', module: '/src/pages/gallery.ts', url: `${SITE}/gallery.html` },
   { html: 'contact.html', module: '/src/pages/contact.ts', url: `${SITE}/contact.html` },
   { html: 'blog.html', module: '/src/pages/blog.ts', url: `${SITE}/blog.html` },
+  // Every blog post that is a Vite entry in vite.config.ts MUST also be listed here,
+  // otherwise it ships as an empty ~3KB app shell with no content and no JSON-LD while
+  // still being advertised in sitemap.xml. That is what happened to the evening-drinks
+  // post between its publication and 2026-08-01.
+  { html: 'bondi-evening-drinks-wine-cocktails.html', module: '/src/pages/blog-post.ts', url: `${SITE}/bondi-evening-drinks-wine-cocktails.html` },
   { html: 'specialty-coffee-guide.html', module: '/src/pages/blog-post.ts', url: `${SITE}/specialty-coffee-guide.html` },
   { html: 'bondi-breakfast-guide.html', module: '/src/pages/blog-post.ts', url: `${SITE}/bondi-breakfast-guide.html` },
   { html: 'cafe-culture-bondi-beach.html', module: '/src/pages/blog-post.ts', url: `${SITE}/cafe-culture-bondi-beach.html` },
 ];
+
+// Guard: any root-level *.html that Vite builds but PAGES omits would be shipped as an
+// empty app shell. Fail the build instead of silently publishing a blank page.
+const STANDALONE = new Set(['404.html', 'book.html']);
+const missing = fs.readdirSync(path.resolve('.'))
+  .filter(f => f.endsWith('.html') && !STANDALONE.has(f))
+  .filter(f => !PAGES.some(p => p.html === f));
+if (missing.length) {
+  console.error(`Prerender FAILED: these pages are built by Vite but missing from PAGES: ${missing.join(', ')}`);
+  console.error('Add them to the PAGES array above, or to STANDALONE if they are intentionally not prerendered.');
+  process.exit(1);
+}
 
 class NoopObserver {
   observe() {}
