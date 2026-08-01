@@ -343,6 +343,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     <span style="color: var(--color-primary);">${ICONS.phone}</span>
                     <a href="tel:${loc.phone}" style="color: var(--color-primary); font-weight: 700;">${loc.phoneFormatted}</a>
                   </div>
+                  <div class="location-detail" style="display:flex;gap:0.75rem;align-items:center;font-size:0.9375rem;color:var(--color-text-muted);">
+                    <span style="color: var(--color-primary);">${ICONS.mail}</span>
+                    <a href="mailto:${loc.email}" style="color: var(--color-primary); font-weight: 700;">${loc.email}</a>
+                  </div>
                 </div>
                 <a href="${config.reservationUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: var(--space-4);">
                   Reserve a Table

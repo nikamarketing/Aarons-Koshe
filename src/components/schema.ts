@@ -12,6 +12,7 @@ function locationSchema(): object {
     '@id': `${config.seo.siteUrl}/#${loc.id}`,
     url: config.seo.siteUrl,
     telephone: loc.phoneFormatted,
+    email: loc.email,
     priceRange: config.brand.priceRange,
     servesCuisine: config.brand.cuisine,
     acceptsReservations: 'True',
@@ -130,6 +131,7 @@ export function generateOrganizationSchema(): string {
     image: `${config.seo.siteUrl}${config.seo.ogImage}`,
     description: config.brand.description,
     telephone: config.locations[0].phoneFormatted,
+    email: config.locations[0].email,
     sameAs: [
       config.social.facebook,
       config.social.instagram,
@@ -137,6 +139,7 @@ export function generateOrganizationSchema(): string {
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: config.locations[0].phoneFormatted,
+      email: config.locations[0].email,
       contactType: 'reservations',
       areaServed: 'AU',
       availableLanguage: 'English',

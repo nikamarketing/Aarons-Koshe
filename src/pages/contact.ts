@@ -45,6 +45,10 @@ document.addEventListener('DOMContentLoaded', () => {
                   <a href="tel:${loc.phone}" style="color: var(--color-primary); font-weight: 700;">${loc.phoneFormatted}</a>
                 </div>
                 <div class="location-detail" style="display:flex;gap:0.75rem;margin-bottom:0.75rem;font-size:0.9375rem;color:var(--color-text-muted);line-height:1.4;">
+                  <span style="color: var(--color-primary); flex-shrink:0; margin-top:2px;">${ICONS.mail}</span>
+                  <a href="mailto:${loc.email}" style="color: var(--color-primary); font-weight: 700;">${loc.email}</a>
+                </div>
+                <div class="location-detail" style="display:flex;gap:0.75rem;margin-bottom:0.75rem;font-size:0.9375rem;color:var(--color-text-muted);line-height:1.4;">
                   <span style="color: var(--color-primary); flex-shrink:0; margin-top:2px;">${ICONS.clock}</span>
                   <span>Open daily: 5:00 AM – 11:00 PM<br>Kitchen until 3:00 PM · Bar from 5:00 PM</span>
                 </div>
@@ -108,6 +112,9 @@ document.addEventListener('DOMContentLoaded', () => {
               <p style="color: var(--color-text-muted); font-size: 0.875rem; margin-bottom: var(--space-2);">Prefer to call us?</p>
               <a href="tel:${loc.phone}" style="color: var(--color-primary); font-weight: 700; font-size: 1.125rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
                 ${ICONS.phone} ${loc.phoneFormatted}
+              </a>
+              <a href="mailto:${loc.email}" style="color: var(--color-text-muted); font-size: 0.9375rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: var(--space-2);">
+                ${ICONS.mail} ${loc.email}
               </a>
             </div>
           </div>

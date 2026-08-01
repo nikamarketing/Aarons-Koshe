@@ -40,6 +40,7 @@ export const SITE_CONFIG = {
       },
       phone: "+61293651234",
       phoneFormatted: "+61 2 9365 1234",
+      email: "contact@aaronskoshe.com.au",
       hours: {
         open: "05:00",
         close: "23:00",

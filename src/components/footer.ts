@@ -56,6 +56,7 @@ export function renderFooter(): string {
           <h4>Visit Us</h4>
           <p>${loc.address.full}</p>
           <a href="tel:${loc.phone}">${loc.phoneFormatted}</a>
+          <a href="mailto:${loc.email}">${loc.email}</a>
           <p style="margin-top: 0.75rem; font-size: 0.8125rem; color: rgba(255,255,255,0.5);">Open Daily</p>
           <p style="margin-bottom: 0.25rem;">5:00 AM – 11:00 PM</p>
           <p style="font-size: 0.8125rem; color: rgba(255,255,255,0.5);">Kitchen until 3:00 PM · Bar from 5:00 PM</p>
