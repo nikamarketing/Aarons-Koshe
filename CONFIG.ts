@@ -97,7 +97,7 @@ export const SITE_CONFIG = {
       "Campbell Parade cafe",
       "dessert cafe Bondi Beach",
     ],
-    ogImage: "/assets/images/og-image.png",
+    ogImage: "/assets/images/og-image-v2.jpg",
     locale: "en_AU",
     twitterCard: "summary_large_image",
   },
