@@ -55,8 +55,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="bookwrap">
     <div class="bookcol">
       <div class="bb-reserve" data-venue="aarons"
-           data-endpoint="https://jrqzrtrqufgronofkwgb.supabase.co/rest/v1/reservations"
-           data-key="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpycXpydHJxdWZncm9ub2Zrd2diIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ5MDg5NzcsImV4cCI6MjEwMDQ4NDk3N30.BiAk6bbFi8QAd8ZGhlKbU4FO1QNR-sthwoXZEOOH0cw"
+           data-endpoint="https://bondi-booking-api.vercel.app/api/book"
            style="--bb-primary:#15588C;--bb-primary-dark:#0E3E63;--bb-accent:#3FA9D0;
                   --bb-cream:#ffffff;--bb-ink:#1A1A1A;--bb-muted:#5f6b74;--bb-field:#ffffff;
                   --bb-font-head:'Playfair Display',Georgia,serif;--bb-font-body:'Lato',system-ui,sans-serif;">
@@ -143,10 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         btn.disabled = true; btn.textContent = "Sending...";
         fetch(endpoint, {
           method: "POST",
-          headers: {
-            "apikey": key, "Authorization": "Bearer " + key,
-            "content-type": "application/json", "Prefer": "return=minimal"
-          },
+          headers: { "content-type": "application/json" },
           body: JSON.stringify(payload)
         })
           .then(function (r) { if (r.ok) { ok(); } else { throw new Error(); } })
